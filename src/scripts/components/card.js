@@ -8,12 +8,12 @@ export const deleteCard = (cardElement) => {
 
 const getTemplate = () => {
   return document
-    .getElementById("card-template")
+    .querySelector("#card-template")
     .content.querySelector(".card")
     .cloneNode(true);
 };
 
-export const createCardElement = (
+export const createCard = (
   data,
   { onPreviewPicture, onLikeIcon, onDeleteCard }
 ) => {
